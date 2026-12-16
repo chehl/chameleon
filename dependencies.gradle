@@ -15,7 +15,7 @@ ext {
     micrometerRegistryVersion = '1.18.0'
     modelmapperVersion = '3.2.8'
     postgresVersion = '42.7.15'
-    springdocVersion = '3.2.1'
+    springdocVersion = '3.3.0'
 
     byteBuddyVersion = '1.18.17'
     cucumberReportingVersion = '5.12.1'
