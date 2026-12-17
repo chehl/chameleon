@@ -10,7 +10,7 @@ ext {
 
     commonsCodecVersion = '1.23.0'
     commonsLangVersion = '3.22.0'
-    jacksonVersion = '2.23.0'
+    jacksonVersion = '2.23.1'
     logstashVersion = '9.0'
     micrometerRegistryVersion = '1.18.0'
     modelmapperVersion = '3.2.8'
