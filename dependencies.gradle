@@ -1,6 +1,6 @@
 ext {
     dependencycheckVersion = '13.1.0'
-    flywayVersion = '13.14.0'
+    flywayVersion = '13.15.0'
     lombokPluginVersion = '9.8.3'
     lombokVersion = '1.18.48'
     springBootVersion = '4.2.1'
