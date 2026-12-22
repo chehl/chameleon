@@ -12,7 +12,7 @@ ext {
     commonsLangVersion = '3.22.0'
     jacksonVersion = '2.23.1'
     logstashVersion = '9.0'
-    micrometerRegistryVersion = '1.18.0'
+    micrometerRegistryVersion = '1.18.1'
     modelmapperVersion = '3.2.8'
     postgresVersion = '42.7.15'
     springdocVersion = '3.3.0'
